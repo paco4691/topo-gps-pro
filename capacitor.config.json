@@ -1,0 +1,22 @@
+{
+  "appId": "com.topogps.pro",
+  "appName": "TopoGPS Pro",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "Geolocation": {
+      "enabled": true
+    },
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#0f172a"
+    },
+    "StatusBar": {
+      "style": "dark",
+      "backgroundColor": "#0f172a"
+    }
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
